@@ -4,5 +4,18 @@
   "createdAt": "2026-12-12T10:48:33.518Z",
   "filename": "822214e7-3ec7-4f46-8d6e-68aa73ee580f.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "7f6d8d7c-dd60-455f-b76b-070a3e003f8b",
+      "role": "user",
+      "content": "hi antigravity i wanna work with you on my GitHub repo",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-12T10:49:01.022Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }

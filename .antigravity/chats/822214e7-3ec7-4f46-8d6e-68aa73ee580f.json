@@ -3,7 +3,7 @@
   "name": "hi antigravity i wanna work with",
   "createdAt": "2026-12-12T10:48:33.518Z",
   "filename": "822214e7-3ec7-4f46-8d6e-68aa73ee580f.json",
-  "geminiStarted": false,
+  "geminiStarted": true,
   "messages": [
     {
       "id": "7f6d8d7c-dd60-455f-b76b-070a3e003f8b",
@@ -15,6 +15,18 @@
       "parent_message_id": null,
       "created_at": "2026-12-12T10:49:01.022Z",
       "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "c2ed9f31-dd77-4e00-b750-f6bd21fd8b4a",
+      "role": "agent",
+      "content": "Hi! Right now this workspace doesn't have a GitHub repository connected yet. \n\nTo connect a repository (or put this project on GitHub), tap the **GitHub mark at the top of the chat** — when you connect one there, your project history will sync to it automatically.\n\nOnce you've connected it (or if you want to start building right away), let me know what you'd like to work on!",
+      "status": "completed",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "7f6d8d7c-dd60-455f-b76b-070a3e003f8b",
+      "created_at": "2026-12-12T10:49:15.691Z",
+      "sender": "macOS",
       "is_cancelled": false
     }
   ]
